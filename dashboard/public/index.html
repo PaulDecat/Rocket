@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">📊 <span>Tableau de bord</span></div>
+    <div class="clock"><span id="date"></span><strong id="time"></strong></div>
+    <div class="status">
+      <span id="status">Chargement…</span>
+      <button id="refresh" title="Tout mettre à jour maintenant">⟳ Actualiser</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- Coin haut gauche : météo -->
+    <section class="panel" id="meteo" style="grid-area: meteo">
+      <h2>☀️ Météo <small class="where"></small><span class="badge"></span></h2>
+      <div class="body"></div>
+    </section>
+
+    <!-- Centre haut : indices mondiaux -->
+    <section class="panel" id="indices" style="grid-area: indices">
+      <h2>🌍 Indices mondiaux <span class="badge"></span></h2>
+      <div class="chips"></div>
+      <div class="body tiles"></div>
+    </section>
+
+    <!-- Coin haut droit : news tech -->
+    <section class="panel" id="tech" style="grid-area: tech">
+      <h2>💻 Veille tech <span class="badge"></span></h2>
+      <div class="body news"></div>
+    </section>
+
+    <!-- Coin bas gauche : calendrier -->
+    <section class="panel" id="agenda" style="grid-area: agenda">
+      <h2>📅 Calendrier
+        <span class="cal-nav"><button data-m="-1" title="Mois précédent">‹</button><button data-m="0" title="Aujourd'hui">•</button><button data-m="1" title="Mois suivant">›</button></span>
+        <span class="badge"></span>
+      </h2>
+      <div class="body"></div>
+    </section>
+
+    <!-- Centre bas : actions PEA -->
+    <section class="panel" id="pea" style="grid-area: pea">
+      <h2>🇫🇷 Actions PEA
+        <span class="sort">Trier : <button data-s="ordre" class="on">liste</button><button data-s="jour">jour</button><button data-s="mois">1 mois</button></span>
+        <span class="badge"></span>
+      </h2>
+      <div class="body"></div>
+    </section>
+
+    <!-- Coin bas droit : news monde -->
+    <section class="panel" id="monde" style="grid-area: monde">
+      <h2>🗞️ Actualité mondiale <span class="badge"></span></h2>
+      <div class="body news"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -6,7 +6,8 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
-    "test": "node tests/unit.js && node tests/e2e.js"
+    "test": "node tests/unit.js && node tests/e2e.js && node tests/dashboard.js",
+    "dashboard": "node dashboard/server.js"
   },
   "engines": {
     "node": ">=18"

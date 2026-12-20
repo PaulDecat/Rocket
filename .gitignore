@@ -4,3 +4,4 @@ node_modules/
 test-results/
 .rocket-key
 .rocket-youtube/
+dashboard/.cache.json

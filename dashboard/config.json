@@ -1,0 +1,72 @@
+{
+  "port": 3001,
+  "ville": "Paris",
+  "indices": [
+    { "symbole": "^FCHI", "nom": "CAC 40", "pays": "🇫🇷" },
+    { "symbole": "^SBF120", "nom": "SBF 120", "pays": "🇫🇷" },
+    { "symbole": "^STOXX50E", "nom": "Euro Stoxx 50", "pays": "🇪🇺" },
+    { "symbole": "^GDAXI", "nom": "DAX", "pays": "🇩🇪" },
+    { "symbole": "^FTSE", "nom": "FTSE 100", "pays": "🇬🇧" },
+    { "symbole": "FTSEMIB.MI", "nom": "FTSE MIB", "pays": "🇮🇹" },
+    { "symbole": "^IBEX", "nom": "IBEX 35", "pays": "🇪🇸" },
+    { "symbole": "^AEX", "nom": "AEX", "pays": "🇳🇱" },
+    { "symbole": "^SSMI", "nom": "SMI", "pays": "🇨🇭" },
+    { "symbole": "^GSPC", "nom": "S&P 500", "pays": "🇺🇸" },
+    { "symbole": "^IXIC", "nom": "Nasdaq", "pays": "🇺🇸" },
+    { "symbole": "^DJI", "nom": "Dow Jones", "pays": "🇺🇸" },
+    { "symbole": "^GSPTSE", "nom": "TSX", "pays": "🇨🇦" },
+    { "symbole": "^BVSP", "nom": "Bovespa", "pays": "🇧🇷" },
+    { "symbole": "^N225", "nom": "Nikkei 225", "pays": "🇯🇵" },
+    { "symbole": "^HSI", "nom": "Hang Seng", "pays": "🇭🇰" },
+    { "symbole": "000001.SS", "nom": "Shanghai", "pays": "🇨🇳" },
+    { "symbole": "^BSESN", "nom": "Sensex", "pays": "🇮🇳" },
+    { "symbole": "^AXJO", "nom": "ASX 200", "pays": "🇦🇺" }
+  ],
+  "marches": [
+    { "symbole": "EURUSD=X", "nom": "EUR/USD" },
+    { "symbole": "GC=F", "nom": "Or" },
+    { "symbole": "BZ=F", "nom": "Brent" },
+    { "symbole": "BTC-EUR", "nom": "Bitcoin €" }
+  ],
+  "pea": [
+    { "symbole": "MC.PA", "nom": "LVMH" },
+    { "symbole": "TTE.PA", "nom": "TotalEnergies" },
+    { "symbole": "AIR.PA", "nom": "Airbus" },
+    { "symbole": "OR.PA", "nom": "L'Oréal" },
+    { "symbole": "RMS.PA", "nom": "Hermès" },
+    { "symbole": "SU.PA", "nom": "Schneider Electric" },
+    { "symbole": "SAF.PA", "nom": "Safran" },
+    { "symbole": "AI.PA", "nom": "Air Liquide" },
+    { "symbole": "SAN.PA", "nom": "Sanofi" },
+    { "symbole": "BNP.PA", "nom": "BNP Paribas" },
+    { "symbole": "CAP.PA", "nom": "Capgemini" },
+    { "symbole": "DSY.PA", "nom": "Dassault Systèmes" },
+    { "symbole": "ASML.AS", "nom": "ASML" },
+    { "symbole": "CW8.PA", "nom": "ETF Amundi MSCI World" },
+    { "symbole": "ESE.PA", "nom": "ETF BNP S&P 500" },
+    { "symbole": "PUST.PA", "nom": "ETF Lyxor Nasdaq-100" }
+  ],
+  "flux_tech": [
+    "https://www.numerama.com/feed/",
+    "https://www.frandroid.com/feed",
+    "https://www.01net.com/actualites/feed/",
+    "https://www.journaldugeek.com/feed/",
+    "https://www.theverge.com/rss/index.xml",
+    "https://hnrss.org/frontpage",
+    "https://news.google.com/rss/search?q=tech+OR+IA+OR+startup+when:1d&hl=fr&gl=FR&ceid=FR:fr"
+  ],
+  "flux_monde": [
+    "https://www.lemonde.fr/international/rss_full.xml",
+    "https://www.france24.com/fr/rss",
+    "https://www.francetvinfo.fr/monde.rss",
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr"
+  ],
+  "calendrier_ics": "",
+  "rafraichissement_minutes": {
+    "bourse": 15,
+    "meteo": 60,
+    "news": 30,
+    "calendrier": 60
+  }
+}

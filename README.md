@@ -17,6 +17,40 @@ Rocket a aussi des onglets **Cuisine**, **Ciné**, **Coach hygiène de vie** et 
 
 ---
 
+## 📊 Nouveau : le Tableau de bord (Bourse, météo, news, calendrier)
+
+Un écran unique, indépendant de Rocket, qui se met à jour tout seul :
+
+| Emplacement | Contenu |
+|---|---|
+| Centre haut | **Indices mondiaux** (CAC 40, SBF 120, Euro Stoxx 50, DAX, FTSE, S&P 500, Nasdaq, Dow Jones, Nikkei, Hang Seng, Shanghai…) + EUR/USD, or, Brent, Bitcoin |
+| Centre bas | **Actions et ETF du PEA** : cours, variation du jour, sur 1 mois, mini-graphique 30 séances (tri possible) |
+| Coin haut gauche | **Météo** : maintenant, 12 prochaines heures, 7 jours |
+| Coin haut droit | **Veille tech** (Numerama, Frandroid, 01net, Journal du Geek, The Verge, Hacker News, Google Actualités) |
+| Coin bas gauche | **Calendrier** : mois en cours, jours fériés, vos événements (clic sur un jour), et votre Google Agenda / Outlook si vous le souhaitez |
+| Coin bas droit | **Actualité mondiale** (Le Monde, France 24, franceinfo, BBC, Google Actualités) |
+
+**Lancer** : double-cliquez sur **`Lancer Tableau de bord.bat`** (seul Node.js est nécessaire, pas de `npm install`).
+La page s'ouvre dans votre navigateur à l'adresse <http://localhost:3001>. Laissez la fenêtre noire ouverte (réduite).
+Autre méthode : `npm run dashboard`.
+
+**Chaque jour, tout seul** : double-cliquez une fois sur **`Tableau de bord au demarrage.bat`** : le tableau de bord
+s'ouvrira à chaque allumage du PC (relancez ce fichier pour annuler). Pendant qu'il tourne, la Bourse se met à jour
+toutes les 15 min, les news toutes les 30 min, la météo toutes les heures, et tout est rechargé à minuit. Le bouton
+**⟳ Actualiser** force une mise à jour immédiate. Sans Internet, les dernières données connues restent affichées.
+
+**Personnaliser** : ouvrez `dashboard/config.json` avec le Bloc-notes (pas besoin de redémarrer) :
+- `"ville"` : votre ville pour la météo ;
+- `"pea"` : vos actions, avec leur symbole Yahoo Finance (ex. `"MC.PA"` pour LVMH à Paris, `"ASML.AS"` à Amsterdam).
+  Le symbole se trouve sur <https://fr.finance.yahoo.com> ;
+- `"indices"`, `"marches"`, `"flux_tech"`, `"flux_monde"` : à compléter ou raccourcir à volonté ;
+- `"calendrier_ics"` : l'adresse secrète iCal de votre agenda (Google Agenda : Paramètres de l'agenda →
+  « Adresse secrète au format iCal »). Les événements récurrents ne sont affichés qu'à leur première date.
+
+Les cours viennent de Yahoo Finance (gratuit, sans clé, avec parfois 15 min de décalage) et la météo d'Open-Meteo.
+
+---
+
 ## 1. Installer (une seule fois)
 
 1. Installez **Node.js** : <https://nodejs.org>, gros bouton **LTS**, puis suivant, suivant, terminer.
