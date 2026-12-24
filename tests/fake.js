@@ -17,7 +17,8 @@ function yahoo(url) {
 }
 function rss(url) {
   const google = url.hostname === 'news.google.com';
-  return new Response('<rss><channel>' + Array.from({ length: 20 }, (_, i) => `<item><title><![CDATA[${url.hostname} titre factice ${i} &amp; l’essai <b>x</b>${google ? ` - Journal ${i % 9}` : ''}]]></title><link>https://exemple.test/${i}?a=1&amp;b=2</link>${google ? `<source url="https://exemple.test">Journal ${i % 9}</source>` : ''}<pubDate>${new Date(Date.now() - i * 1.7e6).toUTCString()}</pubDate></item>`).join('') + '</channel></rss>');
+  const source = (i) => (i % 9 === 8 ? 'Vietnam.vn' : 'Le Monde ' + (i % 9));
+  return new Response('<rss><channel>' + Array.from({ length: 20 }, (_, i) => `<item><title><![CDATA[${url.hostname} titre factice ${i} &amp; l’essai <b>x</b>${google ? ` - ${source(i)}` : ''}]]></title><link>https://exemple.test/${i}?a=1&amp;b=2</link>${google ? `<source url="https://exemple.test">${source(i)}</source>` : ''}<pubDate>${new Date(Date.now() - i * 1.7e6).toUTCString()}</pubDate></item>`).join('') + '</channel></rss>');
 }
 function gemini(url, opts) {
   const body = JSON.parse(opts.body);

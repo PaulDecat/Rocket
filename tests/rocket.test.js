@@ -51,7 +51,11 @@ for (const cat of ['tech', 'ia', 'france', 'monde']) test('actualités : 15 titr
   const { items } = await get('news?cat=' + cat);
   assert.equal(items.length, 15);
   assert.deepEqual(items, [...items].sort((a, b) => b.time - a.time));
-  assert.ok(items.every((i) => !/ - Journal|&amp;|<b>/.test(i.title + i.link)));
+  assert.ok(items.every((i) => !/ - Le Monde|&amp;|<b>/.test(i.title + i.link)));
+});
+test('actualités : politique limitée aux médias retenus', async () => {
+  assert.ok((await get('news?cat=france')).items.every((i) => i.source !== 'Vietnam.vn'));
+  assert.ok((await get('news?cat=monde')).items.every((i) => i.source !== 'Vietnam.vn'));
 });
 test('actualités : doublons retirés, liens dangereux refusés, pas de source unique', () => {
   const mk = (title, source, time) => ({ title, source, time, link: 'https://a.test' });
