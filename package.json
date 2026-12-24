@@ -1,19 +1,13 @@
 {
   "name": "rocket",
-  "version": "1.0.0",
-  "description": "ROCKET — votre morning économique vocal avec Nova et Atlas",
-  "main": "server.js",
+  "version": "8.0.0",
+  "description": "Rocket : la page de tous les jours (bourse, dividendes, tech, politique, recettes, recherche IA)",
   "private": true,
+  "type": "commonjs",
   "scripts": {
-    "start": "node server.js",
-    "test": "node tests/unit.js && node tests/e2e.js"
+    "start": "node launch.js",
+    "serve": "node server.js",
+    "test": "node --test tests/*.test.js"
   },
-  "engines": {
-    "node": ">=18"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.129.0",
-    "msedge-tts": "^2.0.8",
-    "playwright-core": "^1.56.1"
-  }
+  "engines": { "node": ">=18" }
 }
